@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KBBS Farm Lamongan – Ayam Putih Acara Adat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f0f0f;
+      color: #f5f5f5;
+    }
+    .hero-background {
+      background-image: url('https://i.ytimg.com/vi/dwP0jX-hnVI/maxresdefault.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+    }
+    .card {
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+    .btn-primary {
+      background-color: #9ACD32;
+      color: black;
+      padding: 12px 28px;
+      border-radius: 8px;
+    }
+    .btn-primary:hover {
+      background-color: #8AB431;
+    }
+    .footer-bg {
+      background-color: #111;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Header / Navbar -->
+  <header class="bg-green-900 text-white p-4 shadow-md">
+    <nav class="container mx-auto flex justify-between items-center flex-wrap">
+      <a href="#" class="text-2xl font-bold">KBBS Farm</a>
+      <div class="space-x-4 flex flex-wrap">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#produk">Ayam</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="beranda" class="hero-background flex items-center justify-center text-center min-h-[80vh]">
+    <div class="bg-black/60 p-8 rounded-lg">
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Ayam Putih Tembus<br>untuk Tradisi dan Budaya</h1>
+      <p class="text-xl mb-6">KBBS Farm menyediakan ayam putih mulus untuk acara mistik Jawa seperti Suro, 7 bulanan, dan ritual adat lainnya.</p>
+      <a href="#produk" class="btn-primary text-lg font-semibold">Lihat Koleksi</a>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="py-16 bg-[#1b1b1b] text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-6">KBBS Farm – Jejak Putih dari Lamongan</h2>
+      <p class="text-lg mb-4">Berawal dari kecintaan pada tradisi Jawa, kami membudidayakan ayam putih tembus yang diyakini memiliki nilai spiritual dan simbol kemurnian.</p>
+      <p class="text-lg">Ayam-ayam kami dirawat dengan penuh perhatian untuk tujuan ritualis seperti tirakat, syukuran, dan kebutuhan budaya lainnya.</p>
+    </div>
+  </section>
+
+  <!-- Produk -->
+  <section id="produk" class="py-16 bg-black">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">Jenis Ayam Kami</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="card p-6">
+          <h3 class="text-xl font-semibold mb-3">Ayam Putih Polos</h3>
+          <p>Untuk acara suro dan mistik. Tidak bercak, kaki bersih.</p>
+        </div>
+        <div class="card p-6">
+          <h3 class="text-xl font-semibold mb-3">Putih Mata Merah</h3>
+          <p>Jenis langka untuk kebutuhan spiritual tingkat tinggi.</p>
+        </div>
+        <div class="card p-6">
+          <h3 class="text-xl font-semibold mb-3">Ayam Brewok</h3>
+          <p>Populer untuk 7 bulanan dan simbol penjaga rumah.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="py-16 bg-[#1b1b1b] text-center">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-8">Dokumentasi Ayam & Acara</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="img/ayam putih brewok.jpg" alt="Ayam Putih Brewok" class="rounded shadow" />
+        <img src="img/brewok 4 bulan.jpg" alt="Brewok 4 Bulan" class="rounded shadow" />
+        <img src="img/brewok putih 7 bulan.jpg" alt="Brewok Putih 7 Bulan" class="rounded shadow" />
+        <img src="img/Brewok putih tembus.jpg" alt="Brewok Putih Tembus" class="rounded shadow" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-16 bg-black text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-4">Hubungi Kami</h2>
+      <p class="mb-2">📍 Sendangduwur, Paciran – Lamongan</p>
+      <p class="mb-2">📞 0823-1016-9669</p>
+      <p class="mb-6">📧 info@kbbsfarm.com</p>
+      <a href="https://wa.me/62823101696699" class="btn-primary inline-block">Chat via WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-bg text-gray-400 py-6">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="text-center md:text-left">
+        <p class="text-lg font-semibold">&copy; 2025 KBBS Farm Lamongan</p>
+        <p>Dibuat oleh Chulian AI</p>
+      </div>
+      <div class="text-center md:text-right">
+        <a href="https://maps.app.goo.gl/xfvFf9nYt42LgrNbA" target="_blank" class="hover:underline text-sm text-green-400">📍 Lihat Lokasi di Google Maps</a>
+        <p class="text-sm">Sendangduwur, Paciran, Lamongan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
